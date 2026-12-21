@@ -1,4 +1,3 @@
- 
 \<!-- PROFILE INTRODUCTION WITH PHOTO -->
 
 \<table> \<tr> \<td width="70%" valign="middle">
@@ -14,14 +13,12 @@
 \</td>
 
 \<td width="30%" align="center" valign="middle">
-
-<img src="./assets/profile.jpeg"
-     width="200"
-     alt="Nishanth Manian - Profile Photo"/>
-
+\<img src="./assets/profile.jpeg" width="200" alt="Nishanth Manian - Profile Photo"/>
 \</td>
+
 \</tr>
 \</table>
+
 
 
 <!-- ===================== ABOUT ME ===================== -->
