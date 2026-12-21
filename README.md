@@ -82,33 +82,6 @@
 
 ---
 
-<!-- ===================== CONTRIBUTION STREAK ===================== -->
-
-<h2 align="center">📊 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005&theme=react-dark&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
-</p>
-
-<!-- ===================== CONTRIBUTION GRAPH ===================== -->
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
-
-</div>
-
----
-
-<!-- ===================== GITHUB TROPHIES ===================== -->
-
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=nishanth312005&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
 
 </div>
 
