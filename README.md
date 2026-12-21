@@ -108,12 +108,12 @@
 
 
 ---
-
+<!-- ===================== PROJECTS ===================== -->
 ## 🚀 Featured Projects
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 🩸 Sweety – Blood Glucose Tracker
 
@@ -131,8 +131,8 @@ A full-stack healthcare monitoring platform that helps patients track glucose re
 
 🔗 [View Repository](https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 📊 Employee Attendance & Analytics API
 
@@ -150,10 +150,10 @@ A backend API for managing employee attendance and generating useful workforce a
 
 🔗 [View Repository](https://github.com/nishanth312005/Employee-Attendance-Analytics-API)
 
-\</td>
-\</tr>
-\<tr>
-\<td width="50%" valign="top">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎙️ Voice-Controlled Reminder Application
 
@@ -170,8 +170,8 @@ A voice-enabled personal assistant that simplifies reminder creation and daily t
 
 🔗 [View Repository](https://github.com/nishanth312005/voice_remainder_app)
 
-\</td>
-\<td width="50%" valign="top">
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 Simple AI Chatbot
 
@@ -185,7 +185,7 @@ A Python chatbot that uses Natural Language Processing to interact with users.
 - NLP-based text processing
 - AI model integration
 
-\</td> \</tr> \</table>
+</td> \</tr> \</table>
 
 ---
 
