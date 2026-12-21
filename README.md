@@ -15,7 +15,7 @@
 
 \<td width="30%" align="center" valign="middle">
 
-<img src="./assets/profile.jpg"
+<img src="./assets/profile.jpeg"
      width="200"
      alt="Nishanth Manian - Profile Photo"/>
 
