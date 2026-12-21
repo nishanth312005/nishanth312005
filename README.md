@@ -28,7 +28,7 @@
 - 🌱 Building my technical skills through hands-on projects and practical learning.
 - 🚀 Experienced in developing applications using Python, Java, Flutter, and web technologies.
 - 🤝 Enjoy collaborating with others, solving problems, and learning new technologies.
-- 🏏 Cricket player in Punjab with multiple tournament victories.
+- 🏏 Cricket player with multiple tournament victories.
 - 📫 Reach me at **m.nishanthmanian@gmail.com**.
 
 ---
@@ -174,7 +174,7 @@
 
 | Achievement | Description |
 |---|---|
-| 🏏 Cricket Player – Punjab | Active cricket player with multiple tournament victories in Punjab. |
+| 🏏 Cricket Player  | Active cricket player with multiple tournament victories |
 | 💻 Full Stack Development Internship | Completed a 5-month internship at Edu Tantr, Bangalore. |
 | 🚀 Application Development | Developed projects involving Flutter, Python, OpenAI API, Firebase, and Hugging Face. |
 
