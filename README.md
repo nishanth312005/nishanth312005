@@ -84,15 +84,11 @@
 
 <!-- ===================== CONTRIBUTION STREAK ===================== -->
 
-## 🔥 Contribution Streak
+<h2 align="center">📊 Contribution Activity</h2>
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=nishanth312005&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
-
-</div>
-
----
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005&theme=react-dark&hide_border=true" width="100%" alt="Contribution Activity Graph"/>
+</p>
 
 <!-- ===================== CONTRIBUTION GRAPH ===================== -->
 
