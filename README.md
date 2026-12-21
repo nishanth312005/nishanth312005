@@ -106,32 +106,48 @@
 
 ---
 
-<!-- ===================== PROJECTS ===================== -->
+## 🚀 Featured Projects
 
-## 🚀 Projects
+<table>
+<tr>
+<td width="50%" valign="top">
 
-### 1. Voice-Controlled Reminder Application
+### 🎙️ Voice-Controlled Reminder Application
 
-**Technologies:** Flutter | OpenAI API | Firebase
+An intelligent reminder application that allows users to create and manage reminders using voice commands.
 
-- Developed a voice-enabled reminder application using Flutter.
-- Enabled users to create, update, and manage reminders through voice commands.
-- Integrated the OpenAI API to process natural-language voice inputs.
-- Used Firebase for data storage and user authentication.
-- Implemented real-time notifications for scheduled reminders.
-- Designed a responsive and user-friendly interface.
+**Tech Stack:** Flutter · Dart · OpenAI API · Firebase
 
-### 2. Simple AI Chatbot
+- Voice-based interaction
+- AI-powered assistance
+- Firebase data integration
 
-**Technologies:** Python | Hugging Face | NLP
+</td>
+<td width="50%" valign="top">
 
-- Built an AI-powered chatbot using Python and Hugging Face models.
-- Used Natural Language Processing techniques for basic text processing.
-- Integrated pre-trained Hugging Face models to generate context-aware responses.
-- Developed conversational logic to handle different types of user inputs.
-- Focused on creating a simple and interactive chatbot experience.
+### 🤖 Simple AI Chatbot
 
----
+A Python-based chatbot that uses Natural Language Processing to understand user messages and generate responses.
+
+**Tech Stack:** Python · Hugging Face · NLP
+
+- Conversational interaction
+- NLP-based text processing
+- AI model integration
+
+</td>
+</tr>
+</table>
+
+### 💡 What I Build
+
+- Full-stack web applications
+- AI-powered applications
+- Interactive and user-friendly solutions
+
+
+
+
 
 <!-- ===================== ACHIEVEMENTS ===================== -->
 
