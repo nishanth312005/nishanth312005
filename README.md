@@ -1,224 +1,239 @@
-# 👋 Hi, I'm Nishanth Manian!
+ 
+<!-- ===================== PROFILE HEADER ===================== -->
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=NISHANTH%20MANIAN&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Java%20%7C%20AI%20Enthusiast&descAlignY=62&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=180\&section=header\&text=NISHANTH%20MANIAN\&fontSize=42\&fontColor=fff\&animation=twinkling\&fontAlignY=32\&desc=Full%20Stack%20Developer%20%7C%20Python%20%7C%20Java%20%7C%20AI%20Enthusiast\&descAlignY=62\&descSize=16)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:1F6FEB&height=180&section=header&text=Nishanth%20Manian&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Systems%20Student&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Profile banner"/>
 
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Full+Stack+Developer;Python+%7C+Java+Developer;Exploring+Artificial+Intelligence;Building+Real-World+Applications](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=700\&size=28\&duration=3000\&pause=1000\&color=70A5FD\&center=true\&vCenter=true\&width=750\&lines=Full+Stack+Developer;Python+%7C+Java+Developer;Exploring+Artificial+Intelligence;Building+Real-World+Applications)" alt="Typing SVG" />
-\</a>
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=nishanth312005&label=Profile%20Views&color=70a5fd&style=flat-square](https://komarev.com/ghpvc/?username=nishanth312005\&label=Profile%20Views\&color=70a5fd\&style=flat-square)" alt="Profile Views" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Nishanth+Manian!;Full+Stack+Developer+Intern;Python+%7C+Java+%7C+Web+Development;Building+Projects+and+Learning+Every+Day" alt="Typing introduction"/>
 
-\</div>
+<br/>
+
+<a href="https://github.com/nishanth312005">
+  <img src="https://komarev.com/ghpvc/?username=nishanth312005&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile views"/>
+</a>
+
+</div>
 
 ---
+
+<!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
 
-\<img align="right" width="380" src="[https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif](https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif)" alt="Coding animation" />
-
-```python
-class Developer:
-
-    def __init__(self):
-        self.name = "Nishanth Manian"
-        self.location = "India"
-        self.degree = "M.Sc. Software Systems"
-
-        self.stack = [
-            "Python",
-            "Java",
-            "JavaScript",
-            "HTML",
-            "CSS",
-            "MySQL",
-            "Firebase",
-            "Flutter"
-        ]
-
-        self.currently_learning = [
-            "Full Stack Development",
-            "Artificial Intelligence",
-            "API Integration",
-            "Application Development"
-        ]
-
-        self.fun_fact = "I love turning ideas into applications!"
-
-    def motto(self):
-        return "Learn, Build, Improve, Repeat."
-
-
-me = Developer()
-print(me.motto())
-```
-
-- 🎓 Pursuing M.Sc. Software Systems at KG College of Arts and Science.
-- 💻 Interested in Full Stack Development and Software Engineering.
-- 🤖 Exploring Artificial Intelligence and Natural Language Processing.
-- 🚀 Passionate about developing real-world applications.
-- 🌱 Always learning and exploring emerging technologies.
-- 🤝 Enjoy collaborating and solving technical challenges.
+- 🎓 Pursuing **M.Sc. Software Systems** at KG College of Arts and Science.
+- 💻 Interested in **Full Stack Development and Software Development**.
+- 🌱 Building my technical skills through hands-on projects and practical learning.
+- 🚀 Experienced in developing applications using Python, Java, Flutter, and web technologies.
+- 🤝 Enjoy collaborating with others, solving problems, and learning new technologies.
+- 🏏 Cricket player in Punjab with multiple tournament victories.
+- 📫 Reach me at **m.nishanthmanian@gmail.com**.
 
 ---
+
+<!-- ===================== TECHNICAL SKILLS ===================== -->
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
+
+### Web Development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"/>
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3"/>
+</p>
+
+### Databases
+
+<p>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase"/>
+</p>
+
+### Frameworks, APIs and Tools
+
+<p>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter"/>
+  <img src="https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI API"/>
+  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+  <img src="https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge" alt="REST APIs"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</p>
+
+---
+
+<!-- ===================== GITHUB STATISTICS ===================== -->
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/nishanth312005](https://github.com/nishanth312005)">
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api?username=nishanth312005&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=70a5fd&icon_color=bf91f3&text_color=c9d1d9&border_radius=10](https://github-readme-stats.vercel.app/api?username=nishanth312005\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&count_private=true\&bg_color=0d1117\&title_color=70a5fd\&icon_color=bf91f3\&text_color=c9d1d9\&border_radius=10)" alt="GitHub Stats"/>
-\</a>
-\<a href="[https://github.com/nishanth312005](https://github.com/nishanth312005)">
-\<img height="180em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=nishanth312005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=70a5fd&text_color=c9d1d9&langs_count=8&border_radius=10](https://github-readme-stats.vercel.app/api/top-langs/?username=nishanth312005\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0d1117\&title_color=70a5fd\&text_color=c9d1d9\&langs_count=8\&border_radius=10)" alt="Top Languages"/>
-\</a>
+<img height="180em" src="https://github-readme-stats.vercel.app/api?username=nishanth312005&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&include_all_commits=true" alt="GitHub statistics"/>
 
-\</div>
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=nishanth312005&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117" alt="Most used languages"/>
+
+</div>
 
 ---
 
-## 🔥 GitHub Streak
+<!-- ===================== CONTRIBUTION STREAK ===================== -->
 
-\<div align="center">
+## 🔥 Contribution Streak
 
-\<img src="[https://streak-stats.demolab.com?user=nishanth312005&theme=tokyonight-duo&hide_border=true&background=0D1117&ring=70A5FD&fire=BF91F3&currStreakLabel=70A5FD&sideLabels=38BDAE&dates=8B949E&currStreakNum=C9D1D9&sideNums=C9D1D9&stroke=0D1117&border_radius=10](https://streak-stats.demolab.com?user=nishanth312005\&theme=tokyonight-duo\&hide_border=true\&background=0D1117\&ring=70A5FD\&fire=BF91F3\&currStreakLabel=70A5FD\&sideLabels=38BDAE\&dates=8B949E\&currStreakNum=C9D1D9\&sideNums=C9D1D9\&stroke=0D1117\&border_radius=10)" alt="GitHub Streak Stats"/>
+<div align="center">
 
-\</div>
+<img src="https://streak-stats.demolab.com?user=nishanth312005&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
+
+<!-- ===================== CONTRIBUTION GRAPH ===================== -->
 
 ## 📈 Contribution Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005&theme=tokyo-night&bg_color=0d1117&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005\&theme=tokyo-night\&bg_color=0d1117\&color=70a5fd\&line=bf91f3\&point=38bdae\&area=true\&hide_border=true)" width="100%" alt="Contribution Graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=nishanth312005&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
 
-\</div>
+</div>
 
 ---
+
+<!-- ===================== GITHUB TROPHIES ===================== -->
 
 ## 🏆 GitHub Trophies
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=nishanth312005&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7&margin-w=4](https://github-profile-trophy.vercel.app/?username=nishanth312005\&theme=tokyonight\&no-frame=true\&no-bg=true\&row=1\&column=7\&margin-w=4)" width="100%" alt="GitHub Trophies"/>
+<img src="https://github-profile-trophy.vercel.app/?username=nishanth312005&theme=algolia&no-frame=true&no-bg=true&margin-w=8&row=1" width="100%" alt="GitHub trophies"/>
 
-\</div>
+</div>
 
 ---
+
+<!-- ===================== WORK EXPERIENCE ===================== -->
 
 ## 💼 Work Experience
 
-\<details> \<summary>\<b>Edu Tantr | Full Stack Developer Intern | 5 Months | Bangalore\</b>\</summary>
-
-**Role:** Full Stack Developer Intern
+### Full Stack Developer Intern — Edu Tantr, Bangalore
 
 **Duration:** 5 Months
 
-> `Full Stack Development` `REST APIs` `Git` `Database Integration` `Debugging` `Agile Development`
+**Responsibilities:**
 
-- Developed and optimized responsive web applications using frontend and backend technologies.
-- Integrated APIs and application components to improve application performance, usability, and reliability.
-- Applied debugging and problem-solving techniques to resolve development issues.
-- Worked with Git, REST APIs, and database integration.
-- Followed software development best practices in a collaborative Agile environment.
-
-\</details>
-
----
-
-## 🚀 Featured Projects
-
-\<div align="center">
-
-| Project                                                                            | Technology Stack                           | Highlights                                                                                                                                                                            |
-| :--------------------------------------------------------------------------------- | :----------------------------------------- | :------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| 🎙️ [**Voice-Controlled Reminder Application**](https://github.com/nishanth312005) | Flutter, OpenAI API, Firebase              | Developed a voice-enabled reminder application. Integrated OpenAI API for natural language processing, Firebase for authentication and storage, and real-time reminder notifications. |
-| 🤖 [**Simple AI Chatbot**](https://github.com/nishanth312005)                      | Python, Hugging Face, NLP                  | Built an AI-powered chatbot using pre-trained Hugging Face models. Implemented NLP-based text processing and context-aware conversational responses.                                  |
-| 💻 [**Full Stack Development Projects**](https://github.com/nishanth312005)        | HTML, CSS, JavaScript, Java, Python, MySQL | Applied programming, database integration, API development, and problem-solving skills through software development practice.                                                         |
-
-\</div>
+- Developed and optimized responsive web applications using front-end and back-end technologies.
+- Integrated APIs and application components to improve application performance and usability.
+- Worked with REST APIs and database integration.
+- Practiced debugging and problem-solving to improve application reliability.
+- Used Git and followed software development best practices.
+- Collaborated in an Agile development environment.
 
 ---
 
-## 🥇 Achievements & Highlights
+<!-- ===================== PROJECTS ===================== -->
 
-\<div align="center">
+## 🚀 Projects
 
-|  🏅 | Achievement                     | Details                                                                            |
-| :-: | :------------------------------ | :--------------------------------------------------------------------------------- |
-|  💻 | Full Stack Developer Internship | Completed 5 months of internship experience at Edu Tantr, Bangalore.               |
-|  🎓 | Academic Achievement            | Pursuing M.Sc. Software Systems at KG College of Arts and Science.                 |
-|  🤖 | AI Project Development          | Developed an AI chatbot using Python and Hugging Face.                             |
-| 🎙️ | Application Development         | Built a voice-controlled reminder application integrating OpenAI API and Firebase. |
+### 1. Voice-Controlled Reminder Application
 
-\</div>
+**Technologies:** Flutter | OpenAI API | Firebase
 
-*Competition ranks, hackathon wins, awards, and LeetCode statistics were not provided in the resume.*
+- Developed a voice-enabled reminder application using Flutter.
+- Enabled users to create, update, and manage reminders through voice commands.
+- Integrated the OpenAI API to process natural-language voice inputs.
+- Used Firebase for data storage and user authentication.
+- Implemented real-time notifications for scheduled reminders.
+- Designed a responsive and user-friendly interface.
+
+### 2. Simple AI Chatbot
+
+**Technologies:** Python | Hugging Face | NLP
+
+- Built an AI-powered chatbot using Python and Hugging Face models.
+- Used Natural Language Processing techniques for basic text processing.
+- Integrated pre-trained Hugging Face models to generate context-aware responses.
+- Developed conversational logic to handle different types of user inputs.
+- Focused on creating a simple and interactive chatbot experience.
 
 ---
+
+<!-- ===================== ACHIEVEMENTS ===================== -->
+
+## 🥇 Achievements & Activities
+
+| Achievement | Description |
+|---|---|
+| 🏏 Cricket Player – Punjab | Active cricket player with multiple tournament victories in Punjab. |
+| 💻 Full Stack Development Internship | Completed a 5-month internship at Edu Tantr, Bangalore. |
+| 🚀 Application Development | Developed projects involving Flutter, Python, OpenAI API, Firebase, and Hugging Face. |
+
+---
+
+<!-- ===================== EDUCATION ===================== -->
 
 ## 🎓 Education
 
-\<div align="center">
-
-| Degree                               | Institution                                | Year           | Score          |
-| :----------------------------------- | :----------------------------------------- | :------------- | :------------- |
-| Master of Science - Software Systems | KG College of Arts and Science             | 2022 – Present | CGPA: 6.9 / 10 |
-| Higher Secondary Education           | SVGV Matriculation Higher Secondary School | 2021 – 2022    | 60.16%         |
-
-\</div>
+| Qualification | Institution | Duration | Score |
+|---|---|---|---|
+| M.Sc. Software Systems | KG College of Arts and Science | August 2022 – Present | CGPA: 6.9 |
+| Higher Secondary Education | SVGV Matriculation Higher Secondary School | 2021 – 2022 | 60.16% |
 
 ---
 
-## 📚 Currently Learning
+<!-- ===================== CURRENT LEARNING ===================== -->
 
-```text
-🚀 Full Stack Development
-   → Frontend Development
-   → Backend Development
-   → REST API Integration
+## 📚 Areas of Interest & Learning
 
-🤖 Artificial Intelligence
-   → Natural Language Processing
-   → Hugging Face Models
-   → AI-powered Applications
-
-💻 Software Development
-   → Python
-   → Java
-   → Database Management
-   → Problem Solving
-
-☁️ Application Development
-   → Flutter
-   → Firebase
-   → API Integration
-```
+- Full Stack Application Development
+- Python and Java Programming
+- Database Management and SQL
+- REST API Development and Integration
+- Artificial Intelligence and Natural Language Processing
+- Mobile Application Development
 
 ---
 
-## 🤝 Connect With Me
+<!-- ===================== CONNECT ===================== -->
 
-\<div align="center">
+## 🌐 Connect With Me
 
-\<a href="mailto\:m.nishanthmanian\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" alt="Email"/> \</a> \<a href="[https://linkedin.com/in/nishanth-manian31](https://linkedin.com/in/nishanth-manian31)"> \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/> \</a> \<a href="[https://github.com/nishanth312005](https://github.com/nishanth312005)"> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/> \</a>
+<div align="center">
 
-**📧 [m.nishanthmanian@gmail.com](mailto\:m.nishanthmanian@gmail.com)**
+<a href="mailto:m.nishanthmanian@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
+</a>
 
-**📍 India**
+<a href="https://www.linkedin.com/in/nishanth-manian31">
+  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
 
-\</div>
+<a href="https://github.com/nishanth312005">
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+
+</div>
 
 ---
 
-\<div align="center">
+<!-- ===================== FOOTER ===================== -->
 
-### 💡 "Learn, Build, Improve, Repeat."
+<div align="center">
 
-⭐ If you find my projects interesting, consider giving them a star!
+### 💡 "Learn. Build. Improve. Repeat."
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer&animation=twinkling](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&customColorList=6,11,20\&height=120\&section=footer\&animation=twinkling)" width="100%" />
+**Thanks for visiting my profile!**
 
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:1F6FEB&height=100&section=footer" width="100%" alt="Footer banner"/>
+
+</div>
