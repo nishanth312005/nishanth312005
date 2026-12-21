@@ -1,23 +1,26 @@
  
-<!-- ===================== PROFILE HEADER ===================== -->
+\<!-- PROFILE INTRODUCTION WITH PHOTO -->
 
-<div align="center">
+\<table> \<tr> \<td width="70%" valign="middle">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123456,100:1F6FEB&height=180&section=header&text=Nishanth%20Manian&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20Software%20Systems%20Student&descAlignY=58&descSize=17&animation=twinkling" width="100%" alt="Profile banner"/>
+\<h1>Hi, I'm Nishanth Manian 👋\</h1>
 
-<br/>
+\<h3>Full Stack Developer | Software Systems Student\</h3>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Nishanth+Manian!;Full+Stack+Developer+Intern;Python+%7C+Java+%7C+Web+Development;Building+Projects+and+Learning+Every+Day" alt="Typing introduction"/>
+\<p> 💻 Passionate about software development and building applications.\<br> 🚀 Interested in Python, Java, Web Development and AI.\<br> 🏏 Cricket player with multiple tournament victories in Punjab.\<br> 🌱 Always learning and improving my technical skills. \</p>
 
-<br/>
+\<p> \<a href="[https://github.com/nishanth312005](https://github.com/nishanth312005)">GitHub\</a> | \<a href="[https://www.linkedin.com/in/nishanth-manian31](https://www.linkedin.com/in/nishanth-manian31)">LinkedIn\</a> | \<a href="mailto\:m.nishanthmanian\@gmail.com">Email\</a> \</p>
 
-<a href="https://github.com/nishanth312005">
-  <img src="https://komarev.com/ghpvc/?username=nishanth312005&label=Profile%20Views&color=1F6FEB&style=for-the-badge" alt="Profile views"/>
-</a>
+\</td>
 
-</div>
+\<td width="30%" align="center" valign="middle">
 
----
+\<img src="./assets/profile.webp" width="200" alt="Nishanth Manian - Profile Photo"/>
+
+\</td>
+\</tr>
+\</table>
+
 
 <!-- ===================== ABOUT ME ===================== -->
 
