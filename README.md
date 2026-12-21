@@ -15,7 +15,9 @@
 
 \<td width="30%" align="center" valign="middle">
 
-\<img src="./assets/profile.webp" width="200" alt="Nishanth Manian - Profile Photo"/>
+<img src="./assets/profile.jpg"
+     width="200"
+     alt="Nishanth Manian - Profile Photo"/>
 
 \</td>
 \</tr>
