@@ -149,19 +149,21 @@ A backend API built to manage employee attendance data and generate useful atten
 <tr>
 <td width="50%" valign="top">
 
-### 🎙️ Voice-Controlled Reminder Application
+### 🎙️ Voice-Controlled Reminder System
 
-A voice-enabled reminder application designed to simplify reminder creation and management.
+An intelligent personal assistant application that enables users to create, manage, and receive reminders through natural voice commands. Designed to make daily task management easier with hands-free interaction.
 
-**Tech Stack:** Flutter · Dart · OpenAI API · Firebase
+**Tech Stack:** Flutter · Dart · Firebase · Speech-to-Text · Text-to-Speech · Firebase Cloud Messaging
 
 **Key Features**
-- Voice-based interaction
-- AI-powered assistance
-- Firebase integration
+- Voice-based reminder creation and management
+- Speech recognition and voice responses
+- Recurring reminders and flexible scheduling
+- Task categorization and status tracking
+- Audio and visual notifications
+- Firebase authentication and cloud synchronization
 
-</td>
-<td width="50%" valign="top">
+🔗 [View Project on GitHub](https://github.com/nishanth312005/voice_remainder_app)
 
 ### 🤖 Simple AI Chatbot
 
