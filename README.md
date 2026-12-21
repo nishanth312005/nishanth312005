@@ -1,26 +1,24 @@
-\<!-- PROFILE INTRODUCTION WITH PHOTO -->
+<div align="center">
 
-\<table> \<tr> \<td width="70%" valign="middle">
+<img src="https://github.com/nishanth312005/nishanth312005/blob/main/assets/profile.jpeg?raw=true" width="180" alt="Nishanth Manian"/>
 
-\<h1>Hi, I'm Nishanth Manian 👋\</h1>
+# Hi, I'm Nishanth Manian 👋
 
-\<h3>Full Stack Developer | Software Systems Student\</h3>
+### Full Stack Developer | Software Systems Student
 
-\<p> 💻 Passionate about software development and building applications.\<br> 🚀 Interested in Python, Java, Web Development and AI.\<br> 🏏 Cricket player with multiple tournament victories in Punjab.\<br> 🌱 Always learning and improving my technical skills. \</p>
+💻 Passionate about software development and building applications.
 
-\<p> \<a href="[https://github.com/nishanth312005](https://github.com/nishanth312005)">GitHub\</a> | \<a href="[https://www.linkedin.com/in/nishanth-manian31](https://www.linkedin.com/in/nishanth-manian31)">LinkedIn\</a> | \<a href="mailto\:m.nishanthmanian\@gmail.com">Email\</a> \</p>
+🚀 Interested in Python, Java, Web Development and AI.
 
-\</td>
+🏏 Cricket player with multiple tournament victories.
 
-\<td width="30%" align="center" valign="middle">
-\<img src="./assets/profile.jpeg" width="200" alt="Nishanth Manian - Profile Photo"/>
-\</td>
+🌱 Always learning and improving my technical skills.
 
-\</tr>
-\</table>
+<a href="https://github.com/nishanth312005">GitHub</a> |
+<a href="https://www.linkedin.com/in/nishanth-manian31">LinkedIn</a> |
+<a href="mailto:m.nishanthmanian@gmail.com">Email</a>
 
-
-
+</div>
 <!-- ===================== ABOUT ME ===================== -->
 
 ## 👨‍💻 About Me
