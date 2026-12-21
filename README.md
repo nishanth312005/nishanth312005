@@ -105,92 +105,96 @@
 - Collaborated in an Agile development environment.
 
 ---
+
+
+---
+
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
 ### 🩸 Sweety – Blood Glucose Tracker
 
-A full-stack healthcare monitoring platform that helps patients record glucose readings, monitor trends, and share reports with doctors.
+A full-stack healthcare monitoring platform that helps patients track glucose readings, monitor trends, and share reports with doctors.
 
 **Tech Stack:** React.js · Vite · Node.js · Express.js · PostgreSQL · JWT · Recharts
 
 **Key Features**
+
 - Patient and doctor dashboards
 - Glucose tracking and history
 - 7-day and 30-day analytics
 - PDF report generation
-- Secure role-based authentication
+- Secure authentication
 
 🔗 [View Repository](https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker)
 
-</td>
-<td width="50%" valign="top">
+\</td>
+\<td width="50%" valign="top">
 
 ### 📊 Employee Attendance & Analytics API
 
-A backend API built to manage employee attendance data and generate useful attendance analytics.
+A backend API for managing employee attendance and generating useful workforce analytics.
 
 **Tech Stack:** Python · FastAPI · MongoDB
 
 **Key Features**
-- Employee attendance API
-- Attendance data management
+
+- Employee attendance management
+- Attendance data processing
 - MongoDB aggregation-based analytics
-- Employee and date-based data handling
+- Employee and date-based filtering
 - Interactive API documentation
 
 🔗 [View Repository](https://github.com/nishanth312005/Employee-Attendance-Analytics-API)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+\</td>
+\</tr>
+\<tr>
+\<td width="50%" valign="top">
 
-### 🎙️ Voice-Controlled Reminder System
+### 🎙️ Voice-Controlled Reminder Application
 
-An intelligent personal assistant application that enables users to create, manage, and receive reminders through natural voice commands. Designed to make daily task management easier with hands-free interaction.
+A voice-enabled personal assistant that simplifies reminder creation and daily task management.
 
-**Tech Stack:** Flutter · Dart · Firebase · Speech-to-Text · Text-to-Speech · Firebase Cloud Messaging
+**Tech Stack:** Flutter · Dart · Firebase · OpenAI API
 
 **Key Features**
-- Voice-based reminder creation and management
-- Speech recognition and voice responses
-- Recurring reminders and flexible scheduling
-- Task categorization and status tracking
-- Audio and visual notifications
-- Firebase authentication and cloud synchronization
 
-🔗 [View Project on GitHub](https://github.com/nishanth312005/voice_remainder_app)
+- Voice-based reminder creation
+- AI-powered assistance
+- Firebase integration
+- Reminder management
+
+🔗 [View Repository](https://github.com/nishanth312005/voice_remainder_app)
+
+\</td>
+\<td width="50%" valign="top">
 
 ### 🤖 Simple AI Chatbot
 
-A Python chatbot that uses natural language processing to interact with users.
+A Python chatbot that uses Natural Language Processing to interact with users.
 
 **Tech Stack:** Python · Hugging Face · NLP
 
 **Key Features**
+
 - Conversational interaction
 - NLP-based text processing
 - AI model integration
 
-</td>
-</tr>
-</table>
+\</td> \</tr> \</table>
 
 ---
 
 ### 💡 Areas of Interest
+
 - Full Stack Development
 - Backend API Development
 - Artificial Intelligence
 - Data Analytics and Database Management
-
-
-
-
 
 
 <!-- ===================== ACHIEVEMENTS ===================== -->
