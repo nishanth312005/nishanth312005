@@ -116,63 +116,63 @@
 <tr>
 <td width="50%" valign="top" bgcolor="#E8F4FD">
 
-<h3>🩸 Sweety – Blood Glucose Tracker\</h3>
+<h3>🩸 Sweety – Blood Glucose Tracker</h3>
 
 A full-stack healthcare monitoring platform that helps patients track glucose readings, monitor trends, and share reports with doctors.
 
-<b>Tech Stack\</b>\<br/>
+<b>Tech Stack</b><br/>
 React.js · Vite · Node.js · Express.js · PostgreSQL · JWT · Recharts
 
-<b>Key Features\</b>
+<b>Key Features</b>
 
 <ul>
-<li>Patient and doctor dashboards\</li>
-<li>Glucose tracking and history\</li>
-<li>7-day and 30-day analytics\</li>
-<li>PDF report generation\</li>
-<li>Secure authentication\</li>
+<li>Patient and doctor dashboards</li>
+<li>Glucose tracking and history</li>
+<li>7-day and 30-day analytics</li>
+<li>PDF report generation</li>
+<li>Secure authentication</li>
 </ul>
 
-<a href="[https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker](https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker)">🔗 View Repository\</a>
+<a href="[https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker](https://github.com/nishanth312005/Sweety-Blood-Glucose-Tracker)">🔗 View Repository</a>
 
 </td>
 <td width="50%" valign="top" bgcolor="#EDE7F6">
 
-<h3>📊 Employee Attendance & Analytics API\</h3>
+<h3>📊 Employee Attendance & Analytics API</h3>
 
 A backend API for managing employee attendance and generating useful workforce analytics.
 
-<b>Tech Stack\</b>\<br/>
+<b>Tech Stack</b><br/>
 Python · FastAPI · MongoDB
 
-<b>Key Features\</b>
+<b>Key Features</b>
 
 <ul>
-<li>Employee attendance management\</li>
-<li>Attendance data processing\</li>
-<li>MongoDB aggregation-based analytics\</li>
-<li>Employee and date-based filtering\</li>
-<li>Interactive API documentation\</li>
+<li>Employee attendance management</li>
+<li>Attendance data processing</li>
+<li>MongoDB aggregation-based analytics</li>
+<li>Employee and date-based filtering</li>
+<li>Interactive API documentation</li>
 </ul>
 
-<a href="[https://github.com/nishanth312005/Employee-Attendance-Analytics-API](https://github.com/nishanth312005/Employee-Attendance-Analytics-API)">🔗 View Repository\</a>
+<a href="[https://github.com/nishanth312005/Employee-Attendance-Analytics-API](https://github.com/nishanth312005/Employee-Attendance-Analytics-API)">🔗 View Repository</a>
 
 </td> \</tr> \<tr> \<td width="50%" valign="top" bgcolor="#E8F5E9">
 
-<h3>🎙️ Voice-Controlled Reminder Application\</h3>
+<h3>🎙️ Voice-Controlled Reminder Application</h3>
 
 A voice-enabled personal assistant that simplifies reminder creation and daily task management.
 
-<b>Tech Stack\</b>\<br/>
+<b>Tech Stack</b><br/>
 Flutter · Dart · Firebase · OpenAI API
 
-<b>Key Features\</b>
+<b>Key Features</b>
 
 <ul>
-<li>Voice-based reminder creation\</li>
-<li>AI-powered assistance\</li>
-<li>Firebase integration\</li>
-<li>Reminder management\</li>
+<li>Voice-based reminder creation</li>
+<li>AI-powered assistance</li>
+<li>Firebase integration</li>
+<li>Reminder management</li>
 </ul>
 
 <a href="[https://github.com/nishanth312005/voice_remainder_app](https://github.com/nishanth312005/voice_remainder_app)">🔗 View Repository\</a>
@@ -180,25 +180,25 @@ Flutter · Dart · Firebase · OpenAI API
 </td>
 <td width="50%" valign="top" bgcolor="#FFF3E0">
 
-<h3>🤖 Simple AI Chatbot\</h3>
+<h3>🤖 Simple AI Chatbot</h3>
 
 A Python chatbot that uses Natural Language Processing to interact with users.
 
-<b>Tech Stack\</b>\<br/>
+<b>Tech Stack</b><br/>
 Python · Hugging Face · NLP
 
-<b>Key Features\</b>
+<b>Key Features</b>
 
-<ul> \<li>Conversational interaction\</li> \<li>NLP-based text processing\</li> \<li>AI model integration\</li> \</ul>
+<ul> <li>Conversational interaction</li> <li>NLP-based text processing</li> <li>AI model integration</li> </ul>
 
-</td> \</tr> \</table>
+</td> </tr> </table>
 
 ---
 
 <h2 align="center">💡 Areas of Interest\</h2>
 
 <p align="center">
-Backend Development\&nbsp; • \&nbsp;Full Stack Development\&nbsp; • \&nbsp;Artificial Intelligence\&nbsp; • \&nbsp;Data Analytics
+Backend Development&nbsp; • &nbsp;Full Stack Development&nbsp; • &nbsp;Artificial Intelligence&nbsp; • &nbsp;Data Analytics
 </p>
 
 
